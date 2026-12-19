@@ -1,4 +1,4 @@
-## Hi there 👋
+![Header](./github-header-banner.png)
 
 <!--
 **c0opycat/c0opycat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
